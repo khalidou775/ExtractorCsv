@@ -1,0 +1,19 @@
+{
+  "run_id": "bae4164214a541c0b98efc0a260d4889",
+  "started_at": "2026-12-25T03:26:14.707779+00:00",
+  "finished_at": "2026-12-25T03:26:16.699690+00:00",
+  "results": [
+    {
+      "source": "donnees_quebec",
+      "type": "csv",
+      "status": "success",
+      "path": "data\\donnees_quebec\\2026-12-25\\032616_5ba213d0.csv",
+      "count": 17022,
+      "metadata": {
+        "unit": "bytes"
+      }
+    }
+  ],
+  "success": 1,
+  "failed": 0
+}

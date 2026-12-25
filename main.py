@@ -1,16 +1,12 @@
-# This is a sample Python script.
+from web_extractor.config import load_configs
+from web_extractor.factory import ExtractorFactory
+from web_extractor.orchestrator import Orchestrator
 
-# Press Shift+F10 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
+#cfg = load_configs('configs/csv.yaml')[0]
+#print(cfg)
+#result = ExtractorFactory.create(cfg).extract()
+#print(result.path, result.count)
+report = Orchestrator(load_configs('configs')).run(parallel=False)
+print(report['run_id'])
+print('End')
 
-
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
-
-
-# Press the green button in the gutter to run the script.
-if __name__ == '__main__':
-    print_hi('PyCharm')
-
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
